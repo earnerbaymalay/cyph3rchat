@@ -50,7 +50,7 @@
 ### Infrastructure
 
 - [x] GitHub Actions CI/CD pipeline (build, test, lint)
-- [x] GitLab CI pipeline (security scanning)
+- [x] GitHub Actions security workflow (gitleaks + dependency review)
 - [x] Dependency management with `libs.versions.toml`
 - [x] ProGuard rules for release builds
 - [x] ProGuard rules for release builds

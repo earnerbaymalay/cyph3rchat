@@ -146,7 +146,7 @@ Root Key ──┬── DH output ──→ KDF_RK ──→ New Root Key + New
 ### Supply Chain Risk
 - **Dependencies** — all dependencies are pinned in `libs.versions.toml`
 - **Build integrity** — Gradle wrapper checksums verified
-- **CI/CD** — GitLab CI runs security scanning (detect-secrets, OWASP DependencyCheck)
+- **CI/CD** — GitHub Actions runs security scanning (gitleaks secret scan, dependency review)
 
 ## Security Checklist
 
