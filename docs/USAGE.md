@@ -3,7 +3,7 @@
 # 🛡️ C Y P H E R C H A T
 ### *Usage Guide & Instructions.*
 
-**[🔧 Troubleshooting](../TROUBLESHOOTING.md)** · **[📲 Sideload Hub](https://earnerbaymalay.github.io/sideload/)** · **[↩ Back to README](../README.md)**
+**[🔧 Troubleshooting](../TROUBLESHOOTING.md)** · **[↩ Back to README](../README.md)**
 
 </div>
 

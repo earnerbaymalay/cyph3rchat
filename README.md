@@ -7,7 +7,7 @@
 [![Platform](https://img.shields.io/badge/Platform-Android_24%2B-4c566a?style=for-the-badge&logo=android)]()
 [![License](https://img.shields.io/badge/license-MIT-f1fa8c?style=for-the-badge)](LICENSE)
 
-**[📲 Download APK](https://github.com/earnerbaymalay/cyph3rchat/releases)** · **[🌐 Sideload Hub](https://earnerbaymalay.github.io/sideload/)** · **[📖 Usage Guide](docs/USAGE.md)** · **[🔧 Troubleshooting](TROUBLESHOOTING.md)**
+**[📲 Download APK](https://github.com/earnerbaymalay/cyph3rchat/releases)** · **[📖 Usage Guide](docs/USAGE.md)** · **[🔧 Troubleshooting](TROUBLESHOOTING.md)**
 
 </div>
 
@@ -32,10 +32,6 @@
 1. Download the latest APK from [GitHub Releases](https://github.com/earnerbaymalay/cyph3rchat/releases)
 2. Enable "Install unknown apps" in Android settings
 3. Install and open — no account, no phone number, no server
-
-### Install via Sideload Hub (iPhone PWA)
-
-📲 **[Open Cyph3rChat PWA](https://earnerbaymalay.github.io/sideload/cypherchat/)** — install from Safari on iPhone, or any browser on desktop. WebCrypto encryption runs entirely in your browser.
 
 ### Build from Source
 
@@ -133,7 +129,6 @@ Open in Android Studio → Sync Gradle → Run (Minimum SDK 24, Target SDK 34, J
 |---------|----------|-------------|------|
 | 🌗 **Gloam** | 📱 Android / 🖥️ Desktop | Solar-timed CBT journal | [Source →](https://github.com/earnerbaymalay/Gloam) |
 | 🌌 **Aether** | 📱 Android (Termux) | Local-first AI workstation | [Source →](https://github.com/earnerbaymalay/aether) |
-| 📲 **Sideload Hub** | 🌐 Web / PWA | Central app distribution | [Open Hub →](https://earnerbaymalay.github.io/sideload/) |
 | 🧰 **Termux-Vault** | 📱 Android | Encrypted secrets manager | [Source →](https://github.com/earnerbaymalay/Termux-Vault) |
 
 </div>
