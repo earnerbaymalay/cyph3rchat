@@ -71,3 +71,8 @@ dependency-check-report/
 # ===========================
 # .secrets.baseline should be committed
 
+.claude/
+.cursor/
+.qwen/
+.vscode/
+.cursorrules
